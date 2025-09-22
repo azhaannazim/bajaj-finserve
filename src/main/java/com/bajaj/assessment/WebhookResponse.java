@@ -12,7 +12,6 @@ public class WebhookResponse {
     @JsonProperty("webhook")
     private String webhookUrl;
 
-    @JsonProperty("accessToken")
     private String accessToken;
 
     public WebhookResponse() {}

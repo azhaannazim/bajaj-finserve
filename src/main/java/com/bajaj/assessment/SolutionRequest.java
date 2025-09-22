@@ -9,7 +9,6 @@ import lombok.Setter;
 @Getter
 public class SolutionRequest {
 
-    @JsonProperty("finalQuery")
     private String finalQuery;
 
     public SolutionRequest() {}

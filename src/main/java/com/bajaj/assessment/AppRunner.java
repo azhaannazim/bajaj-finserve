@@ -42,7 +42,7 @@ public class AppRunner implements CommandLineRunner {
 		System.out.println("Submitting the final SQL query...");
 		HttpHeaders headers = new HttpHeaders();
 		headers.setContentType(MediaType.APPLICATION_JSON);
-		headers.setBearerAuth(response.getAccessToken());
+		headers.set("Authorization", response.getAccessToken());
 
 		SolutionRequest solutionRequest = new SolutionRequest(finalQuery);
 		HttpEntity<SolutionRequest> entity = new HttpEntity<>(solutionRequest, headers);

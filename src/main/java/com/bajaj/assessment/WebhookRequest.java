@@ -11,10 +11,8 @@ public class WebhookRequest {
 
     private String name;
 
-    @JsonProperty("regNo ")
     private String regNo;
 
-    @JsonProperty("email ")
     private String email;
 
     public WebhookRequest() {}
